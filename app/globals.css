@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #fbf9f3;
+  --bg-secondary: #f3eee3;
+  --bg-card: #ffffff;
+  --brand-green-dark: #163323;
+  --brand-green-mid: #254d37;
+  --brand-green-light: #447458;
+  --brand-gold: #c29b53;
+  --brand-gold-hover: #b08a42;
+  --text-dark: #1b241e;
+  --text-muted: #57655a;
+  --border-light: #e6dfcf;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-dark);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, .font-serif-brand {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Custom Smooth Transitions & Aesthetics */
+.smooth-shadow {
+  box-shadow: 0 10px 30px -10px rgba(22, 51, 35, 0.08);
+}
+
+.smooth-shadow-lg {
+  box-shadow: 0 20px 40px -15px rgba(22, 51, 35, 0.12);
+}
+
+.badge-herbal {
+  background: rgba(37, 77, 55, 0.08);
+  color: #163323;
+  border: 1px solid rgba(37, 77, 55, 0.15);
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f3eee3;
+}
+::-webkit-scrollbar-thumb {
+  background: #254d37;
+  border-radius: 4px;
+}
