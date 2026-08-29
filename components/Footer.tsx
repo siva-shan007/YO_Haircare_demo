@@ -55,15 +55,13 @@ export default function Footer() {
                 <span>Instagram</span>
               </a>
 
-              <a
-                href="https://wa.me/919876543210?text=Hi%20Yaswi%20Organics,%20I%20have%20a%20query%20about%20your%20Herbal%20Hair%20Oil"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-600 transition-all shadow-sm"
+              <button
+                type="button"
+                className="flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-600 transition-all shadow-sm cursor-pointer"
               >
                 <MessageCircle className="w-4 h-4" />
                 <span>WhatsApp</span>
-              </a>
+              </button>
             </div>
           </div>
 
